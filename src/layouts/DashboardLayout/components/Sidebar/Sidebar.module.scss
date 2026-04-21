@@ -1,0 +1,4 @@
+.container {
+    @apply hidden border-r border-gray-200;
+    @apply md:block;
+}
